@@ -2,7 +2,5 @@
  "v": 1,
  "epoch": 1,
  "grace": 15,
- "revoked": [
-  "17M5-6FGT"
- ]
+ "revoked": []
 }
