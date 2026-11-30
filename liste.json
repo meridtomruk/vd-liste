@@ -3,5 +3,12 @@
  "epoch": 2,
  "grace": 15,
  "revoked": [],
- "duyuru": []
+ "duyuru": [
+  {
+   "id": "dmx2wpgnv",
+   "t": "merhabalar",
+   "m": "selamlar",
+   "tip": "bilgi"
+  }
+ ]
 }
