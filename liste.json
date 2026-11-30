@@ -2,5 +2,13 @@
  "v": 1,
  "epoch": 2,
  "grace": 15,
- "revoked": []
+ "revoked": [],
+ "duyuru": [
+  {
+   "id": "dmx2wongd",
+   "t": "yayında",
+   "m": "Yeni güncelleme yayında",
+   "tip": "bilgi"
+  }
+ ]
 }
