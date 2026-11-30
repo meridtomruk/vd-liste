@@ -3,5 +3,11 @@
  "epoch": 2,
  "grace": 15,
  "revoked": [],
- "duyuru": []
+ "duyuru": [],
+ "surum": {
+  "kod": 39,
+  "ad": "1.38",
+  "url": "https:\/\/github.com\/meridtomruk\/vd-liste\/releases\/download\/v1.38\/VaazDunyasi_v1.38.apk",
+  "not": "\"Arapça yazı ve vurgulama iyileştirildi.\""
+ }
 }
