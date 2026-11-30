@@ -5,9 +5,9 @@
  "revoked": [],
  "duyuru": [],
  "surum": {
-  "kod": 39,
-  "ad": "1.38",
-  "url": "https:\/\/github.com\/meridtomruk\/vd-liste\/releases\/download\/v1.38\/VaazDunyasi_v1.38.apk",
-  "not": "\"Arapça yazı ve vurgulama iyileştirildi.\""
+  "kod": 40,
+  "ad": "1.40",
+  "url": "https:\/\/github.com\/meridtomruk\/vd-liste\/releases\/download\/V1.40\/VaazDunyasi_v1.40.1.apk",
+  "not": "\"Arapça yazı ve vurgulama\""
  }
 }
