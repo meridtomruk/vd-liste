@@ -3,7 +3,14 @@
  "epoch": 2,
  "grace": 15,
  "revoked": [],
- "duyuru": [],
+ "duyuru": [
+  {
+   "id": "dmx3f8saw",
+   "t": "Hoşgeldiniz",
+   "m": "1. Enes Tancı\n2. Emrah Aydın\n3. Selcuk Ocal\n4. Mustafa Ağlar\n5. İsmail Börekçi\n6. Burak Alparslan\n7. Servet Meral\n\nKIYMETLİ HOCALARIM HOŞGELDİNİZ İSTİFADELİ OLSUN İNŞALLAH.",
+   "tip": "bilgi"
+  }
+ ],
  "surum": {
   "kod": 40,
   "ad": "1.40",
