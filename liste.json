@@ -3,12 +3,5 @@
  "epoch": 2,
  "grace": 15,
  "revoked": [],
- "duyuru": [
-  {
-   "id": "dmx2wrie2",
-   "t": "selamünaleyküm",
-   "m": "selamünaleyküm",
-   "tip": "bilgi"
-  }
- ]
+ "duyuru": []
 }
