@@ -9,5 +9,8 @@
   "ad": "1.40",
   "url": "https:\/\/github.com\/meridtomruk\/vd-liste\/releases\/download\/V1.40\/VaazDunyasi_v1.40.1.apk",
   "not": "\"Arapça yazı ve vurgulama\""
+ },
+ "reset": {
+  "0FC0-WS2G": 1
  }
 }
