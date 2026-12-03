@@ -3,7 +3,17 @@
  "epoch": 2,
  "grace": 15,
  "revoked": [],
- "duyuru": [],
+ "duyuru": [
+  {
+   "id": "dmx76weez",
+   "t": "Yeni sürüm yayınlandı",
+   "m": "Vaaz Dünyası 1.47 hazır. Cuma hutbesi, namaz vakti ve daha birçok yenilik için güncelleyin.",
+   "tip": "uyari",
+   "url": "https:\/\/github.com\/meridtomruk\/vd-liste\/releases\/latest\/download\/VaazDunyasi.apk",
+   "btn": "Ayrıntı",
+   "bit": "2026-12-03"
+  }
+ ],
  "surum": {
   "kod": 48,
   "ad": "1.47",
