@@ -13,10 +13,10 @@
   }
  ],
  "surum": {
-  "kod": 48,
-  "ad": "1.47",
-  "url": "https:\/\/github.com\/meridtomruk\/vd-liste\/releases\/download\/1.47\/VaazDunyasi.apk",
-  "not": "• Cuma hutbesi uygulama içinde: bu hafta ve geçen haftanın hutbesi, internetsiz de açılır, yazı büyütülebilir\n• Ana sayfada namaz vakti: sonraki vakte kalan süre (flip saat) ve günün altı vakti\n• Namaz vakitlerinde il ve ilçe seçimi (81 il, 973 ilçe)\n• Ezana 5 dakika kala okurken köşede küçük sayaç (Ayarlar'dan açılır)\n• Dini Günler: üç aylar, kandiller, arefe ve bayramlara kalan gün\n• Her hafta 10 yeni Cuma mesajı; mesajlara ekleme yapabilme\n• Konular bölümünde \"Kendi vaazınızı gönderin\"\n• Kürsü cümlelerinde hazırlayanın adı\n• Ana sayfada ve Cuma mesajlarında kendi adınız, göreviniz, il\/ilçeniz\n• \"Uygulamayı tavsiye et\" ile uygulamayı arkadaşlarınıza gönderin\n• Tablet modu: yan çevirince tam ekran\n• Açılış animasyonu ve kullanım rehberi\n• Kod talebi ve onayı artık çok daha hızlı; yeniden kurulumda kod kendiliğinden geri gelir\n• Bilgilendirme notu ve birçok düzeltme"
+  "kod": 53,
+  "ad": "1.52",
+  "url": "https:\/\/github.com\/meridtomruk\/vd-liste\/releases\/download\/V1.52\/VaazDunyasi.apk",
+  "not": "Cuma hutbesi yenilendi: telefona uygun okuma görünümü ve orijinal A4 sayfa. Arapça lafızlar mushaf hattıyla, âyetlerde durak işaretleriyle."
  },
  "reset": {
   "0FC0-WS2G": 5,
