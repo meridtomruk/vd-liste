@@ -13,10 +13,10 @@
   }
  ],
  "surum": {
-  "kod": 53,
-  "ad": "1.52",
-  "url": "https:\/\/github.com\/meridtomruk\/vd-liste\/releases\/download\/V1.52\/VaazDunyasi.apk",
-  "not": "Cuma hutbesi yenilendi: telefona uygun okuma görünümü ve orijinal A4 sayfa. Arapça lafızlar mushaf hattıyla, âyetlerde durak işaretleriyle."
+  "kod": 54,
+  "ad": "1.53",
+  "url": "https:\/\/tinyurl.com\/vaazdunyasi",
+  "not": "Vaaz Dünyası 1.53\n\n• Cuma hutbesi artık Diyanet Haber’den alınıyor.• Hutbe iki sekmeli: solda telefona uygun okuma görünümü, sağda orijinal A4 sayfa.\n• Okuma görünümünde âyet ve hadisin Arapçası orijinal hutbeden doğru yönde gösterilir.\n• Uygulamaya dönüldüğünde hutbe kendiliğinden yenilenir.\n• Vaazlardaki, konulu vaazlardaki ve Mushaf’taki bütün Arapça lafızlar Şeyh Hamdullah mushaf hattıyla yazıldı.\n• Vaazlardaki âyet alıntılarına durak işaretleri eklendi.\n• Tavsiye Et bölümünde “İndirme bağlantısını gönder” seçeneği açıldı."
  },
  "reset": {
   "0FC0-WS2G": 5,
