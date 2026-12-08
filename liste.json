@@ -3,7 +3,14 @@
  "epoch": 2,
  "grace": 15,
  "revoked": [],
- "duyuru": [],
+ "duyuru": [
+  {
+   "id": "dmxf7wcv8",
+   "t": "Kıymetli hocalarım,",
+   "m": "Rahmet ve mağfiret mevsimi olan Üç Aylar, 10 Aralık Perşembe günü başlıyor. Aynı gün Regaip Kandili'ni de idrak edeceğiz.\n\nBu mübarek günlerde cemaatimize okuyabileceğiniz iki vaaz uygulamaya eklendi:\n• Rahmet Mevsimine Hoş Geldin (Üç Aylar)\n• Rağbet Gecesi: Regaib Kandili\n\nVaazlara Konular › Mübarek Gün ve Geceler bölümünden ulaşabilirsiniz.\n\nÜç Aylarınız ve Regaip Kandiliniz mübarek olsun. Rabbim bu günleri ümmet-i Muhammed için hayırlara vesile kılsın.",
+   "tip": "bilgi"
+  }
+ ],
  "surum": {
   "kod": 62,
   "ad": "1.61",
