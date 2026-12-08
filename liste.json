@@ -12,10 +12,10 @@
   }
  ],
  "surum": {
-  "kod": 62,
-  "ad": "1.61",
+  "kod": 65,
+  "ad": "1.64",
   "url": "https:\/\/tinyurl.com\/vaazdunyasi",
-  "not": "Vaaz Dünyası 1.53\n\n• Cuma hutbesi artık Diyanet Haber’den alınıyor.• Hutbe iki sekmeli: solda telefona uygun okuma görünümü, sağda orijinal A4 sayfa.\n• Okuma görünümünde âyet ve hadisin Arapçası orijinal hutbeden doğru yönde gösterilir.\n• Uygulamaya dönüldüğünde hutbe kendiliğinden yenilenir.\n• Vaazlardaki, konulu vaazlardaki ve Mushaf’taki bütün Arapça lafızlar Şeyh Hamdullah mushaf hattıyla yazıldı.\n• Vaazlardaki âyet alıntılarına durak işaretleri eklendi.\n• Tavsiye Et bölümünde “İndirme bağlantısını gönder” seçeneği açıldı."
+  "not": "Yeni sürüm 1.64 hazır! İlk 36 sûre (Fâtiha–Yâsîn) uzun tefsir-vaaz olarak yenilendi; Mübarek Gün ve Geceler, İman ve İmtihan, Aile ve Toplum Ahlakı dizileriyle 22 yeni konulu vaaz eklendi."
  },
  "reset": {
   "0FC0-WS2G": 5,
