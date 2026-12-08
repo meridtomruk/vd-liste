@@ -3,15 +3,7 @@
  "epoch": 2,
  "grace": 15,
  "revoked": [],
- "duyuru": [
-  {
-   "id": "dmx7skci4",
-   "t": "Tavsiye Et",
-   "m": "Uygulama yakında Google Play'de ve Huawei App Gallery'de olacak. Bu sürede testlerden geçebilmesi için aktif kullanıcılara ihtiyaç var. Sizlerde bu uygulamayı kullanır, istifade eder diye düşündüğünüz kişilere göndererek hayra ortak olur musunuz.?\n\nTablet ve Telefon üzerpnden kullanıma uygundur.",
-   "tip": "bilgi",
-   "bit": "2026-12-04"
-  }
- ],
+ "duyuru": [],
  "surum": {
   "kod": 62,
   "ad": "1.61",
