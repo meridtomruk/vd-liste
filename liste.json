@@ -3,14 +3,7 @@
  "epoch": 2,
  "grace": 15,
  "revoked": [],
- "duyuru": [
-  {
-   "id": "dmxrhnws8",
-   "t": "Yeni Haftanın Hutbesi Yayında.",
-   "m": "Hutbe bölümünde bazı telefonlarda Arapça metinler tam gözükmüyorsa uzaklaştırma yapınca düzelmektedir. Üst kısımdaki+,- işaretleri ile ayarlama yapılabilir.",
-   "tip": "bilgi"
-  }
- ],
+ "duyuru": [],
  "surum": {
   "kod": 83,
   "ad": "1.82",
