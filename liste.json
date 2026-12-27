@@ -3,14 +3,7 @@
  "epoch": 2,
  "grace": 15,
  "revoked": [],
- "duyuru": [
-  {
-   "id": "dmy0j6s31",
-   "t": "WhatsApp gruplarında paylaşarak uygulamanın daha çok kişiye ulaşmasına destek olur musunuz?",
-   "m": "Arkadaşlarınıza, dostlarınıza, WhatsApp gruplarınıza uygulamamızı tavsiye eder misiniz? Bu hayra ortak olur musunuz.? Allah razı olsun inşallah.🤲🏻🤲🏻",
-   "tip": "bilgi"
-  }
- ],
+ "duyuru": [],
  "surum": {
   "kod": 114,
   "ad": "2.13",
