@@ -3,7 +3,18 @@
  "epoch": 2,
  "grace": 15,
  "revoked": [],
- "duyuru": [],
+ "duyuru": [
+  {
+   "id": "cmy71x2uw",
+   "t": "*CAMİ ODAKLI BİLGİ FORMU (2026)*",
+   "m": "Selamün aleyküm kıymetli hocalarım,\n\nSon gün: *31 Aralık 2026 Perşembe, mesai bitimi.* Sistem sonra yeniden açılmayacak. Müftülük onayı da aynı güne yetişeceği için son güne bırakmayalım.\n\n*GİRİŞ*\n1) DHYS'ye girin.\n2) *Form İşlemleri > Cami Odaklı Bilgi Formu* menüsünü açın.\n3) Birim ve cami adının doğru olduğunu kontrol edin.\n\n*DOLDURMA*\nKutuyu işaretlemek \"Evet\", boş bırakmak \"Hayır\" demektir. Sorular geçen yılki kılavuza göredir, bu yıl farklılık olabilir.\n\n*1. İbadete açıklık*\n▪️ Cami ibadete açık mı?\n▪️ Ne kadar süre açık? (Tek seçenek: sadece namaz vakitlerinde \/ gün boyu \/ 24 saat)\n\n*2. Ders ve programlar*\n▪️ Haftalık cami dersleri programı var mı? (Üçer aylık dönemlerle \"Cami Dersleri\" ekranına girilen dersler)\n▪️ Haftalık sabah namazı buluşması yapılıyor mu? (Faaliyet ekranına kaydedilen program)\n▪️ Vaiz üstü unvanlı personel hadis dersi veriyor mu?\n\n*3. Kadınlara ait bölüm*\n▪️ Namaz kılma yeri var mı?\n▪️ Temizlik ve ferahlık yönünden elverişli mi?\n▪️ Hangi vakitlerde kullanılıyor? (Birden fazla seçilebilir: beş vakit \/ cuma \/ bayram \/ teravih)\n▪️ Abdest alma yeri var mı?\n\n*4. Engelli erişimi*\n▪️ Cami engelli erişimine uygun mu?\n▪️ Hangi düzenlemeler var? (Birden fazla seçilebilir: en az 120 cm genişlikte rampa \/ abdest yeri-lavabo \/ asansör)\n▪️ İşaret diliyle hutbe var mı? (Varsa tercüme eden personelin bilgileri girilir)\n\n*5. Kütüphane, çocuk ve gençlik*\n▪️ Kitaplık\/kütüphane var mı?\n▪️ Çocuklar veya gençler için özel mekân var mı? (Birden fazla seçilebilir: kütüphane-okuma salonu \/ internet odası \/ oyun odası)\n▪️ Cami Merkezli Gençlik Çalışmaları Grubu var mı?\n\n*6. Ezan ve vaaz*\n▪️ Ezanı cami görevlisi mi okuyor? (Merkezi ezan sistemi kullanılıyorsa işaretlemeyin)\n▪️ Cuma ve bayram vaazlarını cami görevlisi mi yapıyor?\n\n*KAYIT*\nBilgileri kontrol edip *Kaydet*'e basın. Sonra formu yeniden açıp kaydın durduğuna bakın. İlçe müftülüğü inceleyip onaylayacaktır.\n\nBilgileri caminin gerçek durumuna göre girelim. Ayrıntı için müftülüğün gönderdiği tanıtım videosunu izleyebilirsiniz.\n\nAllah kolaylık versin.",
+   "tip": "bilgi",
+   "bit": "2027-01-01",
+   "dk": 1,
+   "tur": "genel",
+   "ak": 1
+  }
+ ],
  "surum": {
   "kod": 114,
   "ad": "2.13",
