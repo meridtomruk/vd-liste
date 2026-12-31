@@ -5,10 +5,10 @@
  "revoked": [],
  "duyuru": [],
  "surum": {
-  "kod": 142,
-  "ad": "2.41",
+  "kod": 143,
+  "ad": "2.42",
   "url": "https:\/\/tinyurl.com\/mra4xcw9",
-  "not": "Aşr-ı şerifler (83 aşır, tam ekran), \nİlim Hazinesi, vaazı PDF olarak paylaşma, \nDini Günler sayfası ve Diyanet'in resmî namaz vakitleri eklendi."
+  "not": "Son sürümde ufak bir hata çıktı: Diyanet Haber hutbeyi 14:21'de yayınladı, fakat adresi \"1-ocak\" yerine \"01-ocak\" yazdı. Uygulama bu yüzden o adreste bulamıyordu yeni sürümle düzeltildi.\n\nEzan vakitlerine hassas ayar yapıldı."
  },
  "reset": {
   "0FC0-WS2G": 5,
