@@ -58,5 +58,60 @@
  "davet": {
   "on": 1,
   "n": 3
- }
+ },
+ "one": [
+  {
+   "id": "omyeby029",
+   "et": "Kandil gecesi",
+   "t": "Mi‘râc: Yükselişin Gecesi",
+   "l": [
+    {
+     "k": "mubarek-geceler",
+     "p": "mg-6",
+     "t": "Mi‘râc: Yükselişin Gecesi"
+    },
+    {
+     "k": "mubarek-geceler",
+     "p": "mg-13",
+     "t": "Yedi Semada Yedi Buluşma"
+    },
+    {
+     "k": "mubarek-geceler",
+     "p": "mg-14",
+     "t": "Miraçtan Yeryüzüne: Bir Toplum Nasıl Yükselir?"
+    },
+    {
+     "k": "mubarek-geceler",
+     "p": "mg-15",
+     "t": "Yolun Geçtiği Şehir: Mescid-i Aksâ"
+    },
+    {
+     "k": "mubarek-geceler",
+     "p": "mg-19",
+     "t": "Hüzünden Zirveye: Miraç Yolculuğunun Kapısı"
+    },
+    {
+     "k": "mubarek-geceler",
+     "p": "mg-20",
+     "t": "Miraç’ın Hediyesi: Namaz, Mü’minin Yükselişi"
+    },
+    {
+     "k": "mubarek-geceler",
+     "p": "mg-21",
+     "t": "Miraç’ta Gösterilen İbret Levhaları ve İmanın Sınavı"
+    }
+   ],
+   "bit": "2027-01-05",
+   "h": 1
+  }
+ ],
+ "bil": [
+  {
+   "id": "bmyeby16u",
+   "t": "Mi‘râc: Yükselişin Gecesi",
+   "m": "7 vaaz hazır. Açmak için dokunun.",
+   "git": "one:omyeby029",
+   "at": 1798888799622
+  }
+ ]
 }
